@@ -1,7 +1,7 @@
 ## Hi there 👋
 I am a Software Engineer that is trying to improve his skills in computer science. I have a bachelor's degree in Computer Science and I am currently studying to get masters.
 ### I have a knowledge of:
-`#C`
+`C`
 <!--
 **jd92910/jd92910** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
