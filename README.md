@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I am a Software Engineer that is trying to improve his skills in computer science.
 <!--
 **jd92910/jd92910** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
